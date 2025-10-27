@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chinna pillalatho maths</title>
+    <style>
+      button {
+        cursor: pointer;
+      }
+      body {
+        background-color: rgb(243, 235, 224);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+      }
+      #result {
+        font-size: 50px;
+        color: purple;
+      }
+      button {
+        background-color: blueviolet;
+        border: none;
+        box-shadow: 5px 5px 10px rgb(40, 40, 55);
+        padding: 10px 30px;
+        border-radius: 5px;
+        color: aliceblue;
+        transition: ease .40s;
+      }
+      button:hover {
+        background-color: rgb(61, 14, 104);
+        transform: scale(1.1);
+      }
+    </style>
+  </head>
+  <body>
+    <p id="result">0</p>
+    <button id="incrementBtn">increment</button>
+    <button id="decrementBtn">decrement</button>
+    <button id="incrementBtnby5">increment by 5</button>
+    <button id="decrementBtnby5">decrement by 5</button>
+    <button id="reset">reset</button>
+    <script src="script.js"></script>
+  </body>
+</html>
